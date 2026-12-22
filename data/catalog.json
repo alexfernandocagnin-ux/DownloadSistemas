@@ -26,10 +26,10 @@
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/apac-latest/APACMAG_0404.exe",
         "size": 2113820,
         "sha256": "969d61da94e534b28d37904aad73c7fda52472e900848c9595c222be2fe576b6",
-        "verified_at": "2026-12-22T02:05:08+00:00"
+        "verified_at": "2026-12-22T08:48:36+00:00"
       },
-      "checked_at": "2026-12-22T08:47:01+00:00",
-      "last_success_at": "2026-12-22T02:05:07+00:00",
+      "checked_at": "2026-12-22T08:48:35+00:00",
+      "last_success_at": "2026-12-22T08:48:35+00:00",
       "official_reachable": true
     },
     "ciha02": {
@@ -56,10 +56,10 @@
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/ciha02-latest/CIHA02_VER2036.exe",
         "size": 3329238,
         "sha256": "9eaed8859e9f3565d077b3af5e82362231f6b40adf9fd6468787a474abd47435",
-        "verified_at": "2026-12-22T02:05:08+00:00"
+        "verified_at": "2026-12-22T08:48:36+00:00"
       },
-      "checked_at": "2026-12-22T08:47:01+00:00",
-      "last_success_at": "2026-12-22T02:05:07+00:00",
+      "checked_at": "2026-12-22T08:48:35+00:00",
+      "last_success_at": "2026-12-22T08:48:35+00:00",
       "official_reachable": true
     },
     "ciha02_installer": {
@@ -85,11 +85,11 @@
         "asset_name": "CIHA02_SETUP_20.00.exe",
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/ciha02-installer-latest/CIHA02_SETUP_20.00.exe",
         "size": 16393417,
-        "verified_at": "2026-12-22T02:05:08+00:00",
+        "verified_at": "2026-12-22T08:48:36+00:00",
         "sha256": "6b738c05d560d7e55cbd46c047c022a62465b817f4ca9408bea94f4f4b81d32b"
       },
-      "checked_at": "2026-12-22T08:47:01+00:00",
-      "last_success_at": "2026-12-22T02:05:07+00:00",
+      "checked_at": "2026-12-22T08:48:35+00:00",
+      "last_success_at": "2026-12-22T08:48:35+00:00",
       "official_reachable": true
     },
     "bpa": {
@@ -117,10 +117,10 @@
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/bpa-latest/BPAMAG0501.exe",
         "size": 7785512,
         "sha256": "56681aa73a69fe5ae7a8610198053ef36d11a63c62c51140d189e6749f593113",
-        "verified_at": "2026-12-22T02:05:08+00:00"
+        "verified_at": "2026-12-22T08:48:36+00:00"
       },
-      "checked_at": "2026-12-22T08:47:01+00:00",
-      "last_success_at": "2026-12-22T02:05:07+00:00",
+      "checked_at": "2026-12-22T08:48:35+00:00",
+      "last_success_at": "2026-12-22T08:48:35+00:00",
       "official_reachable": true
     },
     "sia": {
@@ -148,10 +148,10 @@
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/sia-latest/SIA0611.exe",
         "size": 7590290,
         "sha256": "82d365daf36ba3243c689cadf05b6a8b860dfc42846218dc6e95ae58219f6c1a",
-        "verified_at": "2026-12-22T02:05:08+00:00"
+        "verified_at": "2026-12-22T08:48:36+00:00"
       },
-      "checked_at": "2026-12-22T08:47:04+00:00",
-      "last_success_at": "2026-12-22T02:05:08+00:00",
+      "checked_at": "2026-12-22T08:48:36+00:00",
+      "last_success_at": "2026-12-22T08:48:36+00:00",
       "official_reachable": true
     },
     "fpo_installer": {
@@ -179,10 +179,10 @@
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/fpo-installer-latest/FPOMAG_Instalador_0100.exe",
         "size": 6347935,
         "sha256": "3ffe27832736bbc3363e16315d045921e4a85b3775d44eb1e6ed4f63b5fef156",
-        "verified_at": "2026-12-22T02:05:08+00:00"
+        "verified_at": "2026-12-22T08:48:36+00:00"
       },
-      "checked_at": "2026-12-22T08:47:04+00:00",
-      "last_success_at": "2026-12-22T02:05:08+00:00",
+      "checked_at": "2026-12-22T08:48:36+00:00",
+      "last_success_at": "2026-12-22T08:48:36+00:00",
       "official_reachable": true
     },
     "fpo_update": {
@@ -210,10 +210,10 @@
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/fpo-update-latest/FPOMAG_Atualiza_0308.exe",
         "size": 3646538,
         "sha256": "9726a588abf33997ec9a6df562e162f8c179f8b888849a90a53a7b59896612c6",
-        "verified_at": "2026-12-22T02:05:08+00:00"
+        "verified_at": "2026-12-22T08:48:36+00:00"
       },
-      "checked_at": "2026-12-22T08:47:04+00:00",
-      "last_success_at": "2026-12-22T02:05:08+00:00",
+      "checked_at": "2026-12-22T08:48:36+00:00",
+      "last_success_at": "2026-12-22T08:48:36+00:00",
       "official_reachable": true
     },
     "sihd2": {
@@ -255,10 +255,10 @@
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/sihd2-latest/SIHD2_2371.exe",
         "size": 4570716,
         "sha256": "8399b40b1436b95a9bd7c05bf336fdf4bcc5361198d7a0bdbc6e6552763d2f9a",
-        "verified_at": "2026-12-22T02:05:08+00:00"
+        "verified_at": "2026-12-22T08:48:36+00:00"
       },
-      "checked_at": "2026-12-22T08:47:06+00:00",
-      "last_success_at": "2026-12-22T02:05:08+00:00",
+      "checked_at": "2026-12-22T08:48:36+00:00",
+      "last_success_at": "2026-12-22T08:48:36+00:00",
       "official_reachable": true
     },
     "cnes_app": {
@@ -285,10 +285,10 @@
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/cnes-app-latest/SCNES4880-ATUALIZACAO.ZIP",
         "size": 261541026,
         "sha256": "c1567c27489a850b41206b2c4f7789b0c451067ab8e3d4da4bc0a2fa7be0b782",
-        "verified_at": "2026-12-22T02:05:08+00:00"
+        "verified_at": "2026-12-22T08:48:36+00:00"
       },
-      "checked_at": "2026-12-22T08:47:07+00:00",
-      "last_success_at": "2026-12-22T02:05:08+00:00",
+      "checked_at": "2026-12-22T08:48:36+00:00",
+      "last_success_at": "2026-12-22T08:48:36+00:00",
       "official_reachable": true
     },
     "cnes_complete": {
@@ -317,7 +317,7 @@
         "sha256": "4f772372ea73c5acff956550b0e169240f462d355bed7221f8aeaab49f7ab7ff",
         "verified_at": "2026-12-19T06:56:15+00:00"
       },
-      "checked_at": "2026-12-22T08:47:07+00:00",
+      "checked_at": "2026-12-22T08:48:36+00:00",
       "last_success_at": "2026-12-19T06:56:15+00:00",
       "official_reachable": true,
       "download_error": "TimeoutError"
@@ -7090,14 +7090,14 @@
             "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/bdsia-202611/BDSIA202611b.exe",
             "size": 10522042,
             "sha256": "33c71cc14c41ac78b413288501c6a12a21216ae70cf13cdf593d4cb49dba4cae",
-            "verified_at": "2026-12-22T02:05:26+00:00"
+            "verified_at": "2026-12-22T08:48:37+00:00"
           },
           "catalog_source": null,
           "release_date": "2026-12-21"
         }
       },
-      "checked_at": "2026-12-22T08:47:12+00:00",
-      "last_success_at": "2026-12-22T08:47:12+00:00",
+      "checked_at": "2026-12-22T08:48:36+00:00",
+      "last_success_at": "2026-12-22T08:48:36+00:00",
       "official_reachable": true,
       "pending_competences": [],
       "download_failures": {
@@ -12814,14 +12814,14 @@
             "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/sigtap-202611/TabelaUnificada_202611_v2612211309.zip",
             "size": 2177487,
             "sha256": "43176332f4488e84d45b9d3c3a63cfa20d4679809ff57d62fda1430153571fa8",
-            "verified_at": "2026-12-22T02:05:09+00:00"
+            "verified_at": "2026-12-22T08:48:37+00:00"
           },
           "catalog_source": "community",
           "release_date": null
         }
       },
-      "checked_at": "2026-12-22T08:47:12+00:00",
-      "last_success_at": "2026-12-22T08:47:12+00:00",
+      "checked_at": "2026-12-22T08:48:36+00:00",
+      "last_success_at": "2026-12-22T08:48:36+00:00",
       "official_reachable": false,
       "pending_competences": [],
       "download_failures": {
@@ -14612,10 +14612,10 @@
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/raas-installer-latest/RAAS3_SETUP_0300.exe",
         "size": 32983901,
         "sha256": "21bfb3a29e42205fd92a955efc51802095c1282544a111eb0523dd116416e2b1",
-        "verified_at": "2026-12-22T02:05:08+00:00"
+        "verified_at": "2026-12-22T08:48:36+00:00"
       },
-      "checked_at": "2026-12-22T08:47:08+00:00",
-      "last_success_at": "2026-12-22T02:05:08+00:00",
+      "checked_at": "2026-12-22T08:48:36+00:00",
+      "last_success_at": "2026-12-22T08:48:36+00:00",
       "official_reachable": true
     },
     "raas_update": {
@@ -14644,10 +14644,10 @@
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/raas-update-latest/RAAS3_ATUALIZA_0304.exe",
         "size": 4646055,
         "sha256": "ae8681caa9c20ea16aafc23a35a28b6064011319b1f2bd0a26690929bceb6f0d",
-        "verified_at": "2026-12-22T02:05:19+00:00"
+        "verified_at": "2026-12-22T08:48:36+00:00"
       },
-      "checked_at": "2026-12-22T08:47:08+00:00",
-      "last_success_at": "2026-12-22T02:05:08+00:00",
+      "checked_at": "2026-12-22T08:48:36+00:00",
+      "last_success_at": "2026-12-22T08:48:36+00:00",
       "official_reachable": true
     }
   },
