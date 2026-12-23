@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T02:12:23+00:00",
+  "updated_at": "2026-12-23T09:03:26+00:00",
   "systems": {
     "apac": {
       "label": "APAC Magnético",
@@ -10,8 +10,8 @@
         "version": "0404",
         "release_date": "2026-11-23"
       },
-      "catalog_checked_at": "2026-12-23T02:12:19+00:00",
-      "catalog_attempt_at": "2026-12-23T02:12:19+00:00",
+      "catalog_checked_at": "2026-12-23T09:03:21+00:00",
+      "catalog_attempt_at": "2026-12-23T09:03:21+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -28,7 +28,7 @@
         "sha256": "969d61da94e534b28d37904aad73c7fda52472e900848c9595c222be2fe576b6",
         "verified_at": "2026-12-23T02:13:12+00:00"
       },
-      "checked_at": "2026-12-23T02:13:12+00:00",
+      "checked_at": "2026-12-23T09:03:21+00:00",
       "last_success_at": "2026-12-23T02:13:12+00:00",
       "official_reachable": true
     },
@@ -40,8 +40,8 @@
         "url": "ftp://ftp2.datasus.gov.br/public/sistemas/dsweb/SIHD/CIHA/Programas/CIHA02_VER2036.exe",
         "version": "2036"
       },
-      "catalog_checked_at": "2026-12-23T02:12:19+00:00",
-      "catalog_attempt_at": "2026-12-23T02:12:19+00:00",
+      "catalog_checked_at": "2026-12-23T09:03:21+00:00",
+      "catalog_attempt_at": "2026-12-23T09:03:21+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -58,7 +58,7 @@
         "sha256": "9eaed8859e9f3565d077b3af5e82362231f6b40adf9fd6468787a474abd47435",
         "verified_at": "2026-12-23T02:13:12+00:00"
       },
-      "checked_at": "2026-12-23T02:13:12+00:00",
+      "checked_at": "2026-12-23T09:03:21+00:00",
       "last_success_at": "2026-12-23T02:13:12+00:00",
       "official_reachable": true
     },
@@ -70,8 +70,8 @@
         "url": "ftp://ftp2.datasus.gov.br/public/sistemas/dsweb/SIHD/CIHA/Programas/CIHA02_SETUP_20.00.exe",
         "version": "2000"
       },
-      "catalog_checked_at": "2026-12-23T02:12:19+00:00",
-      "catalog_attempt_at": "2026-12-23T02:12:19+00:00",
+      "catalog_checked_at": "2026-12-23T09:03:21+00:00",
+      "catalog_attempt_at": "2026-12-23T09:03:21+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -88,7 +88,7 @@
         "verified_at": "2026-12-23T02:13:12+00:00",
         "sha256": "6b738c05d560d7e55cbd46c047c022a62465b817f4ca9408bea94f4f4b81d32b"
       },
-      "checked_at": "2026-12-23T02:13:12+00:00",
+      "checked_at": "2026-12-23T09:03:21+00:00",
       "last_success_at": "2026-12-23T02:13:12+00:00",
       "official_reachable": true
     },
@@ -101,8 +101,8 @@
         "version": "0501",
         "release_date": "2026-11-25"
       },
-      "catalog_checked_at": "2026-12-23T02:12:19+00:00",
-      "catalog_attempt_at": "2026-12-23T02:12:19+00:00",
+      "catalog_checked_at": "2026-12-23T09:03:21+00:00",
+      "catalog_attempt_at": "2026-12-23T09:03:21+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -119,7 +119,7 @@
         "sha256": "56681aa73a69fe5ae7a8610198053ef36d11a63c62c51140d189e6749f593113",
         "verified_at": "2026-12-23T02:13:12+00:00"
       },
-      "checked_at": "2026-12-23T02:13:12+00:00",
+      "checked_at": "2026-12-23T09:03:21+00:00",
       "last_success_at": "2026-12-23T02:13:12+00:00",
       "official_reachable": true
     },
@@ -132,8 +132,8 @@
         "version": "0612",
         "release_date": "2026-12-22"
       },
-      "catalog_checked_at": "2026-12-23T02:12:21+00:00",
-      "catalog_attempt_at": "2026-12-23T02:12:21+00:00",
+      "catalog_checked_at": "2026-12-23T09:03:22+00:00",
+      "catalog_attempt_at": "2026-12-23T09:03:22+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -150,7 +150,7 @@
         "sha256": "b91816ab3141f0e9626e56519c7e7cb3d9d9b61c5ac72c6df5c80001546d29a5",
         "verified_at": "2026-12-23T02:13:12+00:00"
       },
-      "checked_at": "2026-12-23T02:13:12+00:00",
+      "checked_at": "2026-12-23T09:03:22+00:00",
       "last_success_at": "2026-12-23T02:13:12+00:00",
       "official_reachable": true
     },
@@ -163,8 +163,8 @@
         "version": "0100",
         "release_date": "2008-06-10"
       },
-      "catalog_checked_at": "2026-12-23T02:12:21+00:00",
-      "catalog_attempt_at": "2026-12-23T02:12:21+00:00",
+      "catalog_checked_at": "2026-12-23T09:03:23+00:00",
+      "catalog_attempt_at": "2026-12-23T09:03:23+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -181,7 +181,7 @@
         "sha256": "3ffe27832736bbc3363e16315d045921e4a85b3775d44eb1e6ed4f63b5fef156",
         "verified_at": "2026-12-23T02:13:12+00:00"
       },
-      "checked_at": "2026-12-23T02:13:12+00:00",
+      "checked_at": "2026-12-23T09:03:23+00:00",
       "last_success_at": "2026-12-23T02:13:12+00:00",
       "official_reachable": true
     },
@@ -194,8 +194,8 @@
         "version": "0308",
         "release_date": "2026-11-21"
       },
-      "catalog_checked_at": "2026-12-23T02:12:21+00:00",
-      "catalog_attempt_at": "2026-12-23T02:12:21+00:00",
+      "catalog_checked_at": "2026-12-23T09:03:23+00:00",
+      "catalog_attempt_at": "2026-12-23T09:03:23+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -212,7 +212,7 @@
         "sha256": "9726a588abf33997ec9a6df562e162f8c179f8b888849a90a53a7b59896612c6",
         "verified_at": "2026-12-23T02:13:12+00:00"
       },
-      "checked_at": "2026-12-23T02:13:12+00:00",
+      "checked_at": "2026-12-23T09:03:23+00:00",
       "last_success_at": "2026-12-23T02:13:12+00:00",
       "official_reachable": true
     },
@@ -240,8 +240,8 @@
           "sihd2_2370.exe"
         ]
       },
-      "catalog_checked_at": "2026-12-23T02:12:21+00:00",
-      "catalog_attempt_at": "2026-12-23T02:12:21+00:00",
+      "catalog_checked_at": "2026-12-23T09:03:24+00:00",
+      "catalog_attempt_at": "2026-12-23T09:03:24+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -258,7 +258,7 @@
         "sha256": "8399b40b1436b95a9bd7c05bf336fdf4bcc5361198d7a0bdbc6e6552763d2f9a",
         "verified_at": "2026-12-23T02:13:12+00:00"
       },
-      "checked_at": "2026-12-23T02:13:12+00:00",
+      "checked_at": "2026-12-23T09:03:24+00:00",
       "last_success_at": "2026-12-23T02:13:12+00:00",
       "official_reachable": true
     },
@@ -270,8 +270,8 @@
         "url": "https://cnes.datasus.gov.br/EstatisticasServlet?path=SCNES4880-ATUALIZACAO.ZIP",
         "version": "4880"
       },
-      "catalog_checked_at": "2026-12-23T02:12:22+00:00",
-      "catalog_attempt_at": "2026-12-23T02:12:22+00:00",
+      "catalog_checked_at": "2026-12-23T09:03:24+00:00",
+      "catalog_attempt_at": "2026-12-23T09:03:24+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -288,7 +288,7 @@
         "sha256": "c1567c27489a850b41206b2c4f7789b0c451067ab8e3d4da4bc0a2fa7be0b782",
         "verified_at": "2026-12-23T02:13:13+00:00"
       },
-      "checked_at": "2026-12-23T02:13:12+00:00",
+      "checked_at": "2026-12-23T09:03:24+00:00",
       "last_success_at": "2026-12-23T02:13:12+00:00",
       "official_reachable": true
     },
@@ -300,8 +300,8 @@
         "url": "https://cnes.datasus.gov.br/EstatisticasServlet?path=SCNES4880-COMPLETA.ZIP",
         "version": "4880"
       },
-      "catalog_checked_at": "2026-12-23T02:12:22+00:00",
-      "catalog_attempt_at": "2026-12-23T02:12:22+00:00",
+      "catalog_checked_at": "2026-12-23T09:03:25+00:00",
+      "catalog_attempt_at": "2026-12-23T09:03:25+00:00",
       "catalog_check_error": null,
       "pending_download": true,
       "current": {
@@ -318,7 +318,7 @@
         "sha256": "4f772372ea73c5acff956550b0e169240f462d355bed7221f8aeaab49f7ab7ff",
         "verified_at": "2026-12-19T06:56:15+00:00"
       },
-      "checked_at": "2026-12-23T02:13:12+00:00",
+      "checked_at": "2026-12-23T09:03:25+00:00",
       "last_success_at": "2026-12-19T06:56:15+00:00",
       "official_reachable": true,
       "download_error": "URLError"
@@ -341,8 +341,8 @@
           "verified_at": "2026-11-12T01:30:46+00:00"
         }
       },
-      "catalog_checked_at": "2026-12-23T02:12:23+00:00",
-      "catalog_attempt_at": "2026-12-23T02:12:23+00:00",
+      "catalog_checked_at": "2026-12-23T09:03:26+00:00",
+      "catalog_attempt_at": "2026-12-23T09:03:26+00:00",
       "catalog_check_error": null,
       "available_releases": [
         {
@@ -7097,8 +7097,8 @@
           "release_date": "2026-12-21"
         }
       },
-      "checked_at": "2026-12-23T02:13:13+00:00",
-      "last_success_at": "2026-12-23T02:13:13+00:00",
+      "checked_at": "2026-12-23T09:03:26+00:00",
+      "last_success_at": "2026-12-23T09:03:26+00:00",
       "official_reachable": true,
       "pending_competences": [],
       "download_failures": {
@@ -7141,8 +7141,8 @@
         "size": 2173129,
         "catalog_source": "community"
       },
-      "catalog_checked_at": "2026-12-23T02:12:23+00:00",
-      "catalog_attempt_at": "2026-12-23T02:12:23+00:00",
+      "catalog_checked_at": "2026-12-23T09:03:26+00:00",
+      "catalog_attempt_at": "2026-12-23T09:03:26+00:00",
       "catalog_check_error": null,
       "available_releases": [
         {
@@ -7194,9 +7194,9 @@
           "revision": "2612211100"
         },
         {
-          "name": "TabelaUnificada_202608_v2612181717.zip",
+          "name": "TabelaUnificada_202608_v2612221842.zip",
           "size": 2154517,
-          "url": "ftp://ftp2.datasus.gov.br/pub/sistemas/tup/downloads/TabelaUnificada_202608_v2612181717.zip",
+          "url": "ftp://ftp2.datasus.gov.br/pub/sistemas/tup/downloads/TabelaUnificada_202608_v2612221842.zip",
           "mirror": {
             "tag": "sigtap-202608",
             "asset_name": "TabelaUnificada_202608_v2608141139.zip",
@@ -7207,12 +7207,12 @@
           },
           "catalog_source": "community",
           "competence": "202608",
-          "revision": "2612181717"
+          "revision": "2612221842"
         },
         {
-          "name": "TabelaUnificada_202607_v2612181527.zip",
+          "name": "TabelaUnificada_202607_v2612221837.zip",
           "size": 2146009,
-          "url": "ftp://ftp2.datasus.gov.br/pub/sistemas/tup/downloads/TabelaUnificada_202607_v2612181527.zip",
+          "url": "ftp://ftp2.datasus.gov.br/pub/sistemas/tup/downloads/TabelaUnificada_202607_v2612221837.zip",
           "mirror": {
             "tag": "sigtap-202607",
             "asset_name": "TabelaUnificada_202607_v2607101010.zip",
@@ -7223,7 +7223,7 @@
           },
           "catalog_source": "community",
           "competence": "202607",
-          "revision": "2612181527"
+          "revision": "2612221837"
         },
         {
           "name": "TabelaUnificada_202606_v2612081041.zip",
@@ -12821,21 +12821,10 @@
           "release_date": null
         }
       },
-      "checked_at": "2026-12-23T02:13:13+00:00",
-      "last_success_at": "2026-12-23T02:13:13+00:00",
+      "checked_at": "2026-12-23T09:03:26+00:00",
+      "last_success_at": "2026-12-23T09:03:26+00:00",
       "official_reachable": false,
-      "pending_competences": [
-        "201002",
-        "201001",
-        "200912",
-        "200911",
-        "200910",
-        "200909",
-        "200908",
-        "200907",
-        "200906",
-        "200905"
-      ],
+      "pending_competences": [],
       "download_failures": {
         "201106": {
           "name": "TabelaUnificada_201106_v1106071108.zip",
@@ -14608,8 +14597,8 @@
         "version": "0300",
         "release_date": "2026-11-05"
       },
-      "catalog_checked_at": "2026-12-23T02:12:22+00:00",
-      "catalog_attempt_at": "2026-12-23T02:12:22+00:00",
+      "catalog_checked_at": "2026-12-23T09:03:25+00:00",
+      "catalog_attempt_at": "2026-12-23T09:03:25+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -14626,7 +14615,7 @@
         "sha256": "21bfb3a29e42205fd92a955efc51802095c1282544a111eb0523dd116416e2b1",
         "verified_at": "2026-12-23T02:13:13+00:00"
       },
-      "checked_at": "2026-12-23T02:13:12+00:00",
+      "checked_at": "2026-12-23T09:03:25+00:00",
       "last_success_at": "2026-12-23T02:13:12+00:00",
       "official_reachable": true
     },
@@ -14640,8 +14629,8 @@
         "version": "0304",
         "release_date": "2026-12-21"
       },
-      "catalog_checked_at": "2026-12-23T02:12:23+00:00",
-      "catalog_attempt_at": "2026-12-23T02:12:23+00:00",
+      "catalog_checked_at": "2026-12-23T09:03:26+00:00",
+      "catalog_attempt_at": "2026-12-23T09:03:26+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -14658,7 +14647,7 @@
         "sha256": "ae8681caa9c20ea16aafc23a35a28b6064011319b1f2bd0a26690929bceb6f0d",
         "verified_at": "2026-12-23T02:13:13+00:00"
       },
-      "checked_at": "2026-12-23T02:13:12+00:00",
+      "checked_at": "2026-12-23T09:03:26+00:00",
       "last_success_at": "2026-12-23T02:13:12+00:00",
       "official_reachable": true
     }
@@ -14967,8 +14956,8 @@
     }
   ],
   "last_check": {
-    "started_at": "2026-12-23T02:12:19+00:00",
-    "completed_at": "2026-12-23T02:12:32+00:00",
+    "started_at": "2026-12-23T09:03:21+00:00",
+    "completed_at": "2026-12-23T09:03:37+00:00",
     "source": "automatic",
     "total": 14,
     "succeeded": 14,
