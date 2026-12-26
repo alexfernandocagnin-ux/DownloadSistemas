@@ -26,10 +26,10 @@
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/apac-latest/APACMAG_0404.exe",
         "size": 2113820,
         "sha256": "969d61da94e534b28d37904aad73c7fda52472e900848c9595c222be2fe576b6",
-        "verified_at": "2026-12-26T08:34:49+00:00"
+        "verified_at": "2026-12-26T15:15:43+00:00"
       },
-      "checked_at": "2026-12-26T15:14:55+00:00",
-      "last_success_at": "2026-12-26T08:34:49+00:00",
+      "checked_at": "2026-12-26T15:15:42+00:00",
+      "last_success_at": "2026-12-26T15:15:42+00:00",
       "official_reachable": true
     },
     "ciha02": {
@@ -56,10 +56,10 @@
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/ciha02-latest/CIHA02_VER2036.exe",
         "size": 3329238,
         "sha256": "9eaed8859e9f3565d077b3af5e82362231f6b40adf9fd6468787a474abd47435",
-        "verified_at": "2026-12-26T08:34:49+00:00"
+        "verified_at": "2026-12-26T15:15:43+00:00"
       },
-      "checked_at": "2026-12-26T15:14:55+00:00",
-      "last_success_at": "2026-12-26T08:34:49+00:00",
+      "checked_at": "2026-12-26T15:15:42+00:00",
+      "last_success_at": "2026-12-26T15:15:42+00:00",
       "official_reachable": true
     },
     "ciha02_installer": {
@@ -85,11 +85,11 @@
         "asset_name": "CIHA02_SETUP_20.00.exe",
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/ciha02-installer-latest/CIHA02_SETUP_20.00.exe",
         "size": 16393417,
-        "verified_at": "2026-12-26T08:34:49+00:00",
+        "verified_at": "2026-12-26T15:15:43+00:00",
         "sha256": "6b738c05d560d7e55cbd46c047c022a62465b817f4ca9408bea94f4f4b81d32b"
       },
-      "checked_at": "2026-12-26T15:14:55+00:00",
-      "last_success_at": "2026-12-26T08:34:49+00:00",
+      "checked_at": "2026-12-26T15:15:42+00:00",
+      "last_success_at": "2026-12-26T15:15:42+00:00",
       "official_reachable": true
     },
     "bpa": {
@@ -117,10 +117,10 @@
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/bpa-latest/BPAMAG0501.exe",
         "size": 7785512,
         "sha256": "56681aa73a69fe5ae7a8610198053ef36d11a63c62c51140d189e6749f593113",
-        "verified_at": "2026-12-26T08:34:49+00:00"
+        "verified_at": "2026-12-26T15:15:43+00:00"
       },
-      "checked_at": "2026-12-26T15:14:55+00:00",
-      "last_success_at": "2026-12-26T08:34:49+00:00",
+      "checked_at": "2026-12-26T15:15:42+00:00",
+      "last_success_at": "2026-12-26T15:15:42+00:00",
       "official_reachable": true
     },
     "sia": {
@@ -148,10 +148,10 @@
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/sia-latest/SIA0612.exe",
         "size": 7591153,
         "sha256": "b91816ab3141f0e9626e56519c7e7cb3d9d9b61c5ac72c6df5c80001546d29a5",
-        "verified_at": "2026-12-26T08:34:50+00:00"
+        "verified_at": "2026-12-26T15:15:43+00:00"
       },
-      "checked_at": "2026-12-26T15:14:56+00:00",
-      "last_success_at": "2026-12-26T08:34:49+00:00",
+      "checked_at": "2026-12-26T15:15:43+00:00",
+      "last_success_at": "2026-12-26T15:15:43+00:00",
       "official_reachable": true
     },
     "fpo_installer": {
@@ -179,10 +179,10 @@
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/fpo-installer-latest/FPOMAG_Instalador_0100.exe",
         "size": 6347935,
         "sha256": "3ffe27832736bbc3363e16315d045921e4a85b3775d44eb1e6ed4f63b5fef156",
-        "verified_at": "2026-12-26T08:34:50+00:00"
+        "verified_at": "2026-12-26T15:15:43+00:00"
       },
-      "checked_at": "2026-12-26T15:14:57+00:00",
-      "last_success_at": "2026-12-26T08:34:49+00:00",
+      "checked_at": "2026-12-26T15:15:43+00:00",
+      "last_success_at": "2026-12-26T15:15:43+00:00",
       "official_reachable": true
     },
     "fpo_update": {
@@ -210,10 +210,10 @@
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/fpo-update-latest/FPOMAG_Atualiza_0308.exe",
         "size": 3646538,
         "sha256": "9726a588abf33997ec9a6df562e162f8c179f8b888849a90a53a7b59896612c6",
-        "verified_at": "2026-12-26T08:34:50+00:00"
+        "verified_at": "2026-12-26T15:15:43+00:00"
       },
-      "checked_at": "2026-12-26T15:14:57+00:00",
-      "last_success_at": "2026-12-26T08:34:49+00:00",
+      "checked_at": "2026-12-26T15:15:43+00:00",
+      "last_success_at": "2026-12-26T15:15:43+00:00",
       "official_reachable": true
     },
     "sihd2": {
@@ -256,10 +256,10 @@
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/sihd2-latest/SIHD2_2371.exe",
         "size": 4570716,
         "sha256": "8399b40b1436b95a9bd7c05bf336fdf4bcc5361198d7a0bdbc6e6552763d2f9a",
-        "verified_at": "2026-12-26T08:34:50+00:00"
+        "verified_at": "2026-12-26T15:15:43+00:00"
       },
-      "checked_at": "2026-12-26T15:14:57+00:00",
-      "last_success_at": "2026-12-26T08:34:49+00:00",
+      "checked_at": "2026-12-26T15:15:43+00:00",
+      "last_success_at": "2026-12-26T15:15:43+00:00",
       "official_reachable": true
     },
     "cnes_app": {
@@ -286,10 +286,10 @@
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/cnes-app-latest/SCNES4880-ATUALIZACAO.ZIP",
         "size": 261541026,
         "sha256": "c1567c27489a850b41206b2c4f7789b0c451067ab8e3d4da4bc0a2fa7be0b782",
-        "verified_at": "2026-12-26T08:34:50+00:00"
+        "verified_at": "2026-12-26T15:15:43+00:00"
       },
-      "checked_at": "2026-12-26T15:14:58+00:00",
-      "last_success_at": "2026-12-26T08:34:50+00:00",
+      "checked_at": "2026-12-26T15:15:43+00:00",
+      "last_success_at": "2026-12-26T15:15:43+00:00",
       "official_reachable": true
     },
     "cnes_complete": {
@@ -318,7 +318,7 @@
         "sha256": "4f772372ea73c5acff956550b0e169240f462d355bed7221f8aeaab49f7ab7ff",
         "verified_at": "2026-12-19T06:56:15+00:00"
       },
-      "checked_at": "2026-12-26T15:14:58+00:00",
+      "checked_at": "2026-12-26T15:15:43+00:00",
       "last_success_at": "2026-12-19T06:56:15+00:00",
       "official_reachable": true,
       "download_error": "TimeoutError"
@@ -7091,34 +7091,38 @@
             "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/bdsia-202611/BDSIA202611c.exe",
             "size": 10299421,
             "sha256": "358e2d4ba927854c8af6b1f8808d5922ba976a84629e8905244f52ce97626dec",
-            "verified_at": "2026-12-26T08:34:50+00:00"
+            "verified_at": "2026-12-26T15:15:43+00:00"
           },
           "catalog_source": null,
           "release_date": "2026-12-23"
         }
       },
-      "checked_at": "2026-12-26T15:14:58+00:00",
-      "last_success_at": "2026-12-26T15:14:58+00:00",
+      "checked_at": "2026-12-26T15:15:43+00:00",
+      "last_success_at": "2026-12-26T15:15:43+00:00",
       "official_reachable": true,
-      "pending_competences": [],
+      "pending_competences": [
+        "200803",
+        "200802",
+        "200801"
+      ],
       "download_failures": {
         "200803": {
           "name": "BDSIA200803b.EXE",
           "error": "OSError",
-          "attempted_at": "2026-12-25T08:56:07+00:00",
-          "retry_after": "2026-12-26T08:56:07+00:00"
+          "attempted_at": "2026-12-26T15:15:50+00:00",
+          "retry_after": "2026-12-27T15:15:50+00:00"
         },
         "200802": {
           "name": "BDSIA200802e.EXE",
           "error": "OSError",
-          "attempted_at": "2026-12-25T08:56:14+00:00",
-          "retry_after": "2026-12-26T08:56:14+00:00"
+          "attempted_at": "2026-12-26T15:15:57+00:00",
+          "retry_after": "2026-12-27T15:15:57+00:00"
         },
         "200801": {
           "name": "BDSIA200801g.EXE",
           "error": "OSError",
-          "attempted_at": "2026-12-25T08:56:21+00:00",
-          "retry_after": "2026-12-26T08:56:21+00:00"
+          "attempted_at": "2026-12-26T15:16:02+00:00",
+          "retry_after": "2026-12-27T15:16:02+00:00"
         }
       }
     },
@@ -12815,112 +12819,129 @@
             "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/sigtap-202611/TabelaUnificada_202611_v2612231724.zip",
             "size": 2177453,
             "sha256": "20b83ff9e886df4322c7cf91dbfcbfc67d2909ea74f6c395047df702c6bcf988",
-            "verified_at": "2026-12-26T08:34:50+00:00"
+            "verified_at": "2026-12-26T15:15:43+00:00"
           },
           "catalog_source": "community",
           "release_date": null
         }
       },
-      "checked_at": "2026-12-26T15:14:59+00:00",
-      "last_success_at": "2026-12-26T15:14:59+00:00",
+      "checked_at": "2026-12-26T15:15:43+00:00",
+      "last_success_at": "2026-12-26T15:15:43+00:00",
       "official_reachable": false,
-      "pending_competences": [],
+      "pending_competences": [
+        "201106",
+        "201011",
+        "201010",
+        "201009",
+        "201008",
+        "201007",
+        "201006",
+        "201005",
+        "201004",
+        "201003",
+        "201002",
+        "201001",
+        "200912",
+        "200911",
+        "200910",
+        "200909"
+      ],
       "download_failures": {
         "201106": {
           "name": "TabelaUnificada_201106_v1106071108.zip",
           "error": "HTTPError",
-          "attempted_at": "2026-12-25T08:56:04+00:00",
-          "retry_after": "2026-12-26T08:56:04+00:00"
+          "attempted_at": "2026-12-26T15:15:47+00:00",
+          "retry_after": "2026-12-27T15:15:47+00:00"
         },
         "201011": {
           "name": "TabelaUnificada_201011_v1012021720.zip",
           "error": "HTTPError",
-          "attempted_at": "2026-12-25T08:56:08+00:00",
-          "retry_after": "2026-12-26T08:56:08+00:00"
+          "attempted_at": "2026-12-26T15:15:51+00:00",
+          "retry_after": "2026-12-27T15:15:51+00:00"
         },
         "201010": {
           "name": "TabelaUnificada_201010_v1010261701.zip",
           "error": "HTTPError",
-          "attempted_at": "2026-12-25T08:56:11+00:00",
-          "retry_after": "2026-12-26T08:56:11+00:00"
+          "attempted_at": "2026-12-26T15:15:54+00:00",
+          "retry_after": "2026-12-27T15:15:54+00:00"
         },
         "201009": {
           "name": "TabelaUnificada_201009_v1010261656.zip",
           "error": "HTTPError",
-          "attempted_at": "2026-12-25T08:56:15+00:00",
-          "retry_after": "2026-12-26T08:56:15+00:00"
+          "attempted_at": "2026-12-26T15:15:57+00:00",
+          "retry_after": "2026-12-27T15:15:57+00:00"
         },
         "201008": {
           "name": "TabelaUnificada_201008_v1008191716.zip",
           "error": "HTTPError",
-          "attempted_at": "2026-12-25T08:56:19+00:00",
-          "retry_after": "2026-12-26T08:56:19+00:00"
+          "attempted_at": "2026-12-26T15:16:00+00:00",
+          "retry_after": "2026-12-27T15:16:00+00:00"
         },
         "201007": {
           "name": "TabelaUnificada_201007_v1007191802.zip",
           "error": "HTTPError",
-          "attempted_at": "2026-12-25T08:56:23+00:00",
-          "retry_after": "2026-12-26T08:56:23+00:00"
+          "attempted_at": "2026-12-26T15:16:03+00:00",
+          "retry_after": "2026-12-27T15:16:03+00:00"
         },
         "201006": {
           "name": "TabelaUnificada_201006_v1006151030.zip",
           "error": "HTTPError",
-          "attempted_at": "2026-12-25T08:56:26+00:00",
-          "retry_after": "2026-12-26T08:56:26+00:00"
+          "attempted_at": "2026-12-26T15:16:06+00:00",
+          "retry_after": "2026-12-27T15:16:06+00:00"
         },
         "201005": {
           "name": "TabelaUnificada_201005_v1004301524.zip",
           "error": "HTTPError",
-          "attempted_at": "2026-12-25T08:56:30+00:00",
-          "retry_after": "2026-12-26T08:56:30+00:00"
+          "attempted_at": "2026-12-26T15:16:09+00:00",
+          "retry_after": "2026-12-27T15:16:09+00:00"
         },
         "201004": {
           "name": "TabelaUnificada_201004_v1004091047.zip",
           "error": "HTTPError",
-          "attempted_at": "2026-12-25T08:56:34+00:00",
-          "retry_after": "2026-12-26T08:56:34+00:00"
+          "attempted_at": "2026-12-26T15:16:13+00:00",
+          "retry_after": "2026-12-27T15:16:13+00:00"
         },
         "201003": {
           "name": "TabelaUnificada_201003_v1003301549.zip",
           "error": "HTTPError",
-          "attempted_at": "2026-12-25T08:56:38+00:00",
-          "retry_after": "2026-12-26T08:56:38+00:00"
+          "attempted_at": "2026-12-26T15:16:15+00:00",
+          "retry_after": "2026-12-27T15:16:15+00:00"
         },
         "201002": {
           "name": "TabelaUnificada_201002_v1003021002.zip",
           "error": "HTTPError",
-          "attempted_at": "2026-12-25T08:56:42+00:00",
-          "retry_after": "2026-12-26T08:56:42+00:00"
+          "attempted_at": "2026-12-26T15:16:19+00:00",
+          "retry_after": "2026-12-27T15:16:19+00:00"
         },
         "201001": {
           "name": "TabelaUnificada_201001_v1002101002.zip",
           "error": "HTTPError",
-          "attempted_at": "2026-12-25T08:56:45+00:00",
-          "retry_after": "2026-12-26T08:56:45+00:00"
+          "attempted_at": "2026-12-26T15:16:22+00:00",
+          "retry_after": "2026-12-27T15:16:22+00:00"
         },
         "200912": {
           "name": "TabelaUnificada_200912_v1001071408.zip",
           "error": "HTTPError",
-          "attempted_at": "2026-12-25T08:56:49+00:00",
-          "retry_after": "2026-12-26T08:56:49+00:00"
+          "attempted_at": "2026-12-26T15:16:30+00:00",
+          "retry_after": "2026-12-27T15:16:30+00:00"
         },
         "200911": {
           "name": "TabelaUnificada_200911_v0912161011.zip",
           "error": "HTTPError",
-          "attempted_at": "2026-12-25T08:56:53+00:00",
-          "retry_after": "2026-12-26T08:56:53+00:00"
+          "attempted_at": "2026-12-26T15:16:33+00:00",
+          "retry_after": "2026-12-27T15:16:33+00:00"
         },
         "200910": {
           "name": "TabelaUnificada_200910_v0911101613.zip",
           "error": "HTTPError",
-          "attempted_at": "2026-12-25T08:56:57+00:00",
-          "retry_after": "2026-12-26T08:56:57+00:00"
+          "attempted_at": "2026-12-26T15:16:36+00:00",
+          "retry_after": "2026-12-27T15:16:36+00:00"
         },
         "200909": {
           "name": "TabelaUnificada_200909_v0910021614.zip",
           "error": "HTTPError",
-          "attempted_at": "2026-12-25T08:57:01+00:00",
-          "retry_after": "2026-12-26T08:57:01+00:00"
+          "attempted_at": "2026-12-26T15:16:39+00:00",
+          "retry_after": "2026-12-27T15:16:39+00:00"
         },
         "200908": {
           "name": "TabelaUnificada_200908_v0909101418.zip",
@@ -14613,10 +14634,10 @@
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/raas-installer-latest/RAAS3_SETUP_0300.exe",
         "size": 32983901,
         "sha256": "21bfb3a29e42205fd92a955efc51802095c1282544a111eb0523dd116416e2b1",
-        "verified_at": "2026-12-26T08:34:50+00:00"
+        "verified_at": "2026-12-26T15:15:43+00:00"
       },
-      "checked_at": "2026-12-26T15:14:58+00:00",
-      "last_success_at": "2026-12-26T08:34:50+00:00",
+      "checked_at": "2026-12-26T15:15:43+00:00",
+      "last_success_at": "2026-12-26T15:15:43+00:00",
       "official_reachable": true
     },
     "raas_update": {
@@ -14645,10 +14666,10 @@
         "asset_url": "https://github.com/alexfernandocagnin-ux/DownloadSistemas/releases/download/raas-update-latest/RAAS3_ATUALIZA_0304.exe",
         "size": 4646055,
         "sha256": "ae8681caa9c20ea16aafc23a35a28b6064011319b1f2bd0a26690929bceb6f0d",
-        "verified_at": "2026-12-26T08:34:50+00:00"
+        "verified_at": "2026-12-26T15:15:43+00:00"
       },
-      "checked_at": "2026-12-26T15:14:58+00:00",
-      "last_success_at": "2026-12-26T08:34:50+00:00",
+      "checked_at": "2026-12-26T15:15:43+00:00",
+      "last_success_at": "2026-12-26T15:15:43+00:00",
       "official_reachable": true
     }
   },
