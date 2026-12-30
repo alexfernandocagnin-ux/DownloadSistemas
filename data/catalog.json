@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:31:56+00:00",
+  "updated_at": "2026-12-30T22:27:00+00:00",
   "systems": {
     "apac": {
       "label": "APAC Magnético",
@@ -10,8 +10,8 @@
         "version": "0404",
         "release_date": "2026-11-23"
       },
-      "catalog_checked_at": "2026-12-30T16:31:47+00:00",
-      "catalog_attempt_at": "2026-12-30T16:31:47+00:00",
+      "catalog_checked_at": "2026-12-30T22:26:55+00:00",
+      "catalog_attempt_at": "2026-12-30T22:26:55+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -28,7 +28,7 @@
         "sha256": "969d61da94e534b28d37904aad73c7fda52472e900848c9595c222be2fe576b6",
         "verified_at": "2026-12-30T16:32:40+00:00"
       },
-      "checked_at": "2026-12-30T16:32:39+00:00",
+      "checked_at": "2026-12-30T22:26:55+00:00",
       "last_success_at": "2026-12-30T16:32:39+00:00",
       "official_reachable": true
     },
@@ -40,8 +40,8 @@
         "url": "ftp://ftp2.datasus.gov.br/public/sistemas/dsweb/SIHD/CIHA/Programas/CIHA02_VER2036.exe",
         "version": "2036"
       },
-      "catalog_checked_at": "2026-12-30T16:31:47+00:00",
-      "catalog_attempt_at": "2026-12-30T16:31:47+00:00",
+      "catalog_checked_at": "2026-12-30T22:26:55+00:00",
+      "catalog_attempt_at": "2026-12-30T22:26:55+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -58,7 +58,7 @@
         "sha256": "9eaed8859e9f3565d077b3af5e82362231f6b40adf9fd6468787a474abd47435",
         "verified_at": "2026-12-30T16:32:40+00:00"
       },
-      "checked_at": "2026-12-30T16:32:39+00:00",
+      "checked_at": "2026-12-30T22:26:55+00:00",
       "last_success_at": "2026-12-30T16:32:39+00:00",
       "official_reachable": true
     },
@@ -70,8 +70,8 @@
         "url": "ftp://ftp2.datasus.gov.br/public/sistemas/dsweb/SIHD/CIHA/Programas/CIHA02_SETUP_20.00.exe",
         "version": "2000"
       },
-      "catalog_checked_at": "2026-12-30T16:31:47+00:00",
-      "catalog_attempt_at": "2026-12-30T16:31:47+00:00",
+      "catalog_checked_at": "2026-12-30T22:26:55+00:00",
+      "catalog_attempt_at": "2026-12-30T22:26:55+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -88,7 +88,7 @@
         "verified_at": "2026-12-30T16:32:40+00:00",
         "sha256": "6b738c05d560d7e55cbd46c047c022a62465b817f4ca9408bea94f4f4b81d32b"
       },
-      "checked_at": "2026-12-30T16:32:39+00:00",
+      "checked_at": "2026-12-30T22:26:55+00:00",
       "last_success_at": "2026-12-30T16:32:39+00:00",
       "official_reachable": true
     },
@@ -101,8 +101,8 @@
         "version": "0501",
         "release_date": "2026-11-25"
       },
-      "catalog_checked_at": "2026-12-30T16:31:47+00:00",
-      "catalog_attempt_at": "2026-12-30T16:31:47+00:00",
+      "catalog_checked_at": "2026-12-30T22:26:55+00:00",
+      "catalog_attempt_at": "2026-12-30T22:26:55+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -119,7 +119,7 @@
         "sha256": "56681aa73a69fe5ae7a8610198053ef36d11a63c62c51140d189e6749f593113",
         "verified_at": "2026-12-30T16:32:40+00:00"
       },
-      "checked_at": "2026-12-30T16:32:39+00:00",
+      "checked_at": "2026-12-30T22:26:55+00:00",
       "last_success_at": "2026-12-30T16:32:39+00:00",
       "official_reachable": true
     },
@@ -127,15 +127,15 @@
       "label": "SIA (instalador)",
       "official_page": "https://sia.datasus.gov.br/versao/listar_ftp_sia.php",
       "latest": {
-        "name": "SIA0613.exe",
-        "url": "ftp://arpoador.datasus.gov.br/siasus/sia/SIA0613.exe",
-        "version": "0613",
-        "release_date": "2026-12-29"
+        "name": "SIA0614.exe",
+        "url": "ftp://arpoador.datasus.gov.br/siasus/sia/SIA0614.exe",
+        "version": "0614",
+        "release_date": "2026-12-30"
       },
-      "catalog_checked_at": "2026-12-30T16:31:48+00:00",
-      "catalog_attempt_at": "2026-12-30T16:31:48+00:00",
+      "catalog_checked_at": "2026-12-30T22:26:56+00:00",
+      "catalog_attempt_at": "2026-12-30T22:26:56+00:00",
       "catalog_check_error": null,
-      "pending_download": false,
+      "pending_download": true,
       "current": {
         "name": "SIA0613.exe",
         "size": null,
@@ -150,7 +150,7 @@
         "sha256": "ede48d3bd2b23c888241270a91b267116ce862928196d4a808ae33f1f6d9594f",
         "verified_at": "2026-12-30T16:32:40+00:00"
       },
-      "checked_at": "2026-12-30T16:32:40+00:00",
+      "checked_at": "2026-12-30T22:26:56+00:00",
       "last_success_at": "2026-12-30T16:32:40+00:00",
       "official_reachable": true
     },
@@ -163,8 +163,8 @@
         "version": "0100",
         "release_date": "2008-06-10"
       },
-      "catalog_checked_at": "2026-12-30T16:31:49+00:00",
-      "catalog_attempt_at": "2026-12-30T16:31:49+00:00",
+      "catalog_checked_at": "2026-12-30T22:26:56+00:00",
+      "catalog_attempt_at": "2026-12-30T22:26:56+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -181,7 +181,7 @@
         "sha256": "3ffe27832736bbc3363e16315d045921e4a85b3775d44eb1e6ed4f63b5fef156",
         "verified_at": "2026-12-30T16:32:40+00:00"
       },
-      "checked_at": "2026-12-30T16:32:40+00:00",
+      "checked_at": "2026-12-30T22:26:56+00:00",
       "last_success_at": "2026-12-30T16:32:40+00:00",
       "official_reachable": true
     },
@@ -194,8 +194,8 @@
         "version": "0309",
         "release_date": "2026-12-29"
       },
-      "catalog_checked_at": "2026-12-30T16:31:49+00:00",
-      "catalog_attempt_at": "2026-12-30T16:31:49+00:00",
+      "catalog_checked_at": "2026-12-30T22:26:58+00:00",
+      "catalog_attempt_at": "2026-12-30T22:26:58+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -212,7 +212,7 @@
         "sha256": "06869c56156e1849d8aeb037059b315fb9abbccc60cab1cc808dc7d97576c204",
         "verified_at": "2026-12-30T16:32:40+00:00"
       },
-      "checked_at": "2026-12-30T16:32:40+00:00",
+      "checked_at": "2026-12-30T22:26:58+00:00",
       "last_success_at": "2026-12-30T16:32:40+00:00",
       "official_reachable": true
     },
@@ -240,8 +240,8 @@
           "sihd2_2370.exe"
         ]
       },
-      "catalog_checked_at": "2026-12-30T16:31:50+00:00",
-      "catalog_attempt_at": "2026-12-30T16:31:50+00:00",
+      "catalog_checked_at": "2026-12-30T22:26:58+00:00",
+      "catalog_attempt_at": "2026-12-30T22:26:58+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -258,7 +258,7 @@
         "sha256": "8399b40b1436b95a9bd7c05bf336fdf4bcc5361198d7a0bdbc6e6552763d2f9a",
         "verified_at": "2026-12-30T16:32:40+00:00"
       },
-      "checked_at": "2026-12-30T16:32:40+00:00",
+      "checked_at": "2026-12-30T22:26:58+00:00",
       "last_success_at": "2026-12-30T16:32:40+00:00",
       "official_reachable": true
     },
@@ -270,8 +270,8 @@
         "url": "https://cnes.datasus.gov.br/EstatisticasServlet?path=SCNES4880-ATUALIZACAO.ZIP",
         "version": "4880"
       },
-      "catalog_checked_at": "2026-12-30T16:31:52+00:00",
-      "catalog_attempt_at": "2026-12-30T16:31:52+00:00",
+      "catalog_checked_at": "2026-12-30T22:26:58+00:00",
+      "catalog_attempt_at": "2026-12-30T22:26:58+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -288,7 +288,7 @@
         "sha256": "c1567c27489a850b41206b2c4f7789b0c451067ab8e3d4da4bc0a2fa7be0b782",
         "verified_at": "2026-12-30T16:32:41+00:00"
       },
-      "checked_at": "2026-12-30T16:32:40+00:00",
+      "checked_at": "2026-12-30T22:26:58+00:00",
       "last_success_at": "2026-12-30T16:32:40+00:00",
       "official_reachable": true
     },
@@ -300,8 +300,8 @@
         "url": "https://cnes.datasus.gov.br/EstatisticasServlet?path=SCNES4880-COMPLETA.ZIP",
         "version": "4880"
       },
-      "catalog_checked_at": "2026-12-30T16:31:52+00:00",
-      "catalog_attempt_at": "2026-12-30T16:31:52+00:00",
+      "catalog_checked_at": "2026-12-30T22:26:59+00:00",
+      "catalog_attempt_at": "2026-12-30T22:26:59+00:00",
       "catalog_check_error": null,
       "pending_download": true,
       "current": {
@@ -318,7 +318,7 @@
         "sha256": "4f772372ea73c5acff956550b0e169240f462d355bed7221f8aeaab49f7ab7ff",
         "verified_at": "2026-12-19T06:56:15+00:00"
       },
-      "checked_at": "2026-12-30T16:32:40+00:00",
+      "checked_at": "2026-12-30T22:26:59+00:00",
       "last_success_at": "2026-12-19T06:56:15+00:00",
       "official_reachable": true,
       "download_error": "TimeoutError"
@@ -341,8 +341,8 @@
           "verified_at": "2026-12-30T16:33:19+00:00"
         }
       },
-      "catalog_checked_at": "2026-12-30T16:31:53+00:00",
-      "catalog_attempt_at": "2026-12-30T16:31:53+00:00",
+      "catalog_checked_at": "2026-12-30T22:27:00+00:00",
+      "catalog_attempt_at": "2026-12-30T22:27:00+00:00",
       "catalog_check_error": null,
       "available_releases": [
         {
@@ -7127,8 +7127,8 @@
           "release_date": "2026-12-30"
         }
       },
-      "checked_at": "2026-12-30T16:32:41+00:00",
-      "last_success_at": "2026-12-30T16:32:41+00:00",
+      "checked_at": "2026-12-30T22:27:00+00:00",
+      "last_success_at": "2026-12-30T22:27:00+00:00",
       "official_reachable": true,
       "pending_competences": [],
       "download_failures": {
@@ -7156,10 +7156,10 @@
       "label": "SIGTAP · Tabela Unificada",
       "official_page": "http://sigtap.datasus.gov.br/tabela-unificada/app/download.jsp",
       "latest": {
-        "name": "TabelaUnificada_202612_v2612291926.zip",
-        "url": "ftp://ftp2.datasus.gov.br/pub/sistemas/tup/downloads/TabelaUnificada_202612_v2612291926.zip",
+        "name": "TabelaUnificada_202612_v2612301454.zip",
+        "url": "ftp://ftp2.datasus.gov.br/pub/sistemas/tup/downloads/TabelaUnificada_202612_v2612301454.zip",
         "competence": "202612",
-        "revision": "2612291926",
+        "revision": "2612301454",
         "mirror": {
           "tag": "sigtap-202612",
           "asset_name": "TabelaUnificada_202612_v2612291926.zip",
@@ -7169,15 +7169,15 @@
           "verified_at": "2026-12-30T08:38:15+00:00"
         }
       },
-      "catalog_checked_at": "2026-12-30T16:31:56+00:00",
-      "catalog_attempt_at": "2026-12-30T16:31:56+00:00",
+      "catalog_checked_at": "2026-12-30T22:27:00+00:00",
+      "catalog_attempt_at": "2026-12-30T22:27:00+00:00",
       "catalog_check_error": null,
       "available_releases": [
         {
-          "name": "TabelaUnificada_202612_v2612291926.zip",
-          "url": "ftp://ftp2.datasus.gov.br/pub/sistemas/tup/downloads/TabelaUnificada_202612_v2612291926.zip",
+          "name": "TabelaUnificada_202612_v2612301454.zip",
+          "url": "ftp://ftp2.datasus.gov.br/pub/sistemas/tup/downloads/TabelaUnificada_202612_v2612301454.zip",
           "competence": "202612",
-          "revision": "2612291926",
+          "revision": "2612301454",
           "mirror": {
             "tag": "sigtap-202612",
             "asset_name": "TabelaUnificada_202612_v2612291926.zip",
@@ -12878,8 +12878,8 @@
           "release_date": null
         }
       },
-      "checked_at": "2026-12-30T16:32:41+00:00",
-      "last_success_at": "2026-12-30T16:32:41+00:00",
+      "checked_at": "2026-12-30T22:27:00+00:00",
+      "last_success_at": "2026-12-30T22:27:00+00:00",
       "official_reachable": true,
       "pending_competences": [],
       "download_failures": {
@@ -14654,8 +14654,8 @@
         "version": "0300",
         "release_date": "2026-11-05"
       },
-      "catalog_checked_at": "2026-12-30T16:31:52+00:00",
-      "catalog_attempt_at": "2026-12-30T16:31:52+00:00",
+      "catalog_checked_at": "2026-12-30T22:26:59+00:00",
+      "catalog_attempt_at": "2026-12-30T22:26:59+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -14672,7 +14672,7 @@
         "sha256": "21bfb3a29e42205fd92a955efc51802095c1282544a111eb0523dd116416e2b1",
         "verified_at": "2026-12-30T16:32:41+00:00"
       },
-      "checked_at": "2026-12-30T16:32:40+00:00",
+      "checked_at": "2026-12-30T22:26:59+00:00",
       "last_success_at": "2026-12-30T16:32:40+00:00",
       "official_reachable": true
     },
@@ -14686,8 +14686,8 @@
         "version": "0305",
         "release_date": "2026-12-28"
       },
-      "catalog_checked_at": "2026-12-30T16:31:53+00:00",
-      "catalog_attempt_at": "2026-12-30T16:31:53+00:00",
+      "catalog_checked_at": "2026-12-30T22:26:59+00:00",
+      "catalog_attempt_at": "2026-12-30T22:26:59+00:00",
       "catalog_check_error": null,
       "pending_download": false,
       "current": {
@@ -14704,12 +14704,27 @@
         "sha256": "3a34d09e09c853b9ccbacb5e09349e9c924c514bd1173b0267de28d7efaf61d3",
         "verified_at": "2026-12-30T16:32:41+00:00"
       },
-      "checked_at": "2026-12-30T16:32:40+00:00",
+      "checked_at": "2026-12-30T22:26:59+00:00",
       "last_success_at": "2026-12-30T16:32:40+00:00",
       "official_reachable": true
     }
   },
   "updates": [
+    {
+      "id": "sigtap:202612:TabelaUnificada_202612_v2612301454.zip",
+      "system_key": "sigtap",
+      "system": "SIGTAP · Tabela Unificada",
+      "name": "TabelaUnificada_202612_v2612301454.zip",
+      "found_at": "2026-12-30T22:27:00+00:00",
+      "competence": "202612"
+    },
+    {
+      "id": "sia:SIA0614.exe:SIA0614.exe",
+      "system_key": "sia",
+      "system": "SIA (instalador)",
+      "name": "SIA0614.exe",
+      "found_at": "2026-12-30T22:26:56+00:00"
+    },
     {
       "id": "bdsia:202612:BDSIA202612a.exe",
       "system_key": "bdsia",
@@ -15067,8 +15082,8 @@
     }
   ],
   "last_check": {
-    "started_at": "2026-12-30T16:31:47+00:00",
-    "completed_at": "2026-12-30T16:32:05+00:00",
+    "started_at": "2026-12-30T22:26:55+00:00",
+    "completed_at": "2026-12-30T22:27:09+00:00",
     "source": "automatic",
     "total": 14,
     "succeeded": 14,
